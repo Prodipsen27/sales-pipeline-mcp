@@ -1,0 +1,76 @@
+{
+  "deals": [
+    {
+      "id": 1,
+      "company": "Acme Corp",
+      "value": 50000,
+      "stage": "Negotiation",
+      "owner": "Sarah Chen",
+      "last_stage_change": "2026-04-15",
+      "created_at": "2026-03-01"
+    },
+    {
+      "id": 2,
+      "company": "Bright Labs",
+      "value": 28000,
+      "stage": "Proposal",
+      "owner": "James Park",
+      "last_stage_change": "2026-05-02",
+      "created_at": "2026-04-10"
+    },
+    {
+      "id": 3,
+      "company": "Cascade Fin",
+      "value": 75000,
+      "stage": "Qualified",
+      "owner": "Sarah Chen",
+      "last_stage_change": "2026-05-05",
+      "created_at": "2026-04-20"
+    },
+    {
+      "id": 4,
+      "company": "Delta Tech",
+      "value": 15000,
+      "stage": "Discovery",
+      "owner": "James Park",
+      "last_stage_change": "2026-06-05",
+      "created_at": "2026-06-05"
+    },
+    {
+      "id": 5,
+      "company": "Echo Solutions",
+      "value": 100000,
+      "stage": "Closed Won",
+      "owner": "Elena Rostova",
+      "last_stage_change": "2026-04-20",
+      "created_at": "2026-03-15"
+    },
+    {
+      "id": 6,
+      "company": "Falcon Inc",
+      "value": 45000,
+      "stage": "Closed Lost",
+      "owner": "Elena Rostova",
+      "last_stage_change": "2026-05-10",
+      "created_at": "2026-04-01"
+    },
+    {
+      "id": 7,
+      "company": "Giga Industries",
+      "value": 120000,
+      "stage": "Proposal",
+      "owner": "Marcus Aurelius",
+      "last_stage_change": "2026-06-08",
+      "created_at": "2026-05-25"
+    },
+    {
+      "id": 8,
+      "company": "Horizon Group",
+      "value": 35000,
+      "stage": "Discovery",
+      "owner": "Marcus Aurelius",
+      "last_stage_change": "2026-06-10",
+      "created_at": "2026-05-20"
+    }
+  ]
+}
