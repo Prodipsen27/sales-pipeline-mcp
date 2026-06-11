@@ -6,18 +6,17 @@ A Model Context Protocol (MCP) server that exposes a sales deal pipeline as tool
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│              Google Gemini (via @google/genai)          │
-│                      (MCP Host Agent)                   │
+│                          User                           │
 └───────────────────────────┬─────────────────────────────┘
                             │
-                            │ stdio (transport)
+                            │ 
                             ▼
 ┌─────────────────────────────────────────────────────────┐
 │                      MCP Client                         │
 │                      (agent.ts)                         │
 └───────────────────────────┬─────────────────────────────┘
                             │
-                            │ stdio (transport)
+                            │
                             ▼
 ┌─────────────────────────────────────────────────────────┐
 │                      MCP Server                         │
